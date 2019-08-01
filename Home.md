@@ -20,3 +20,7 @@ Welcome to the locker-system-layout wiki!
 #### assist developer 정소원(jungsowon)
 - coding
 - pull request
+
+#### tech advisor 한상준(viaduct)
+- view
+- advice
