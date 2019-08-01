@@ -1,15 +1,22 @@
 Welcome to the locker-system-layout wiki!
 
-# 퍼미션
-## 학부, 학과 별 필터링
-1. 1,2학년
- - 소프트웨어융합대학 
- - 소프트웨어학부
+### team among
+#### leader developer 최재강(cjg9040)
+- code review
+- merge
+- project settings
+- coding
 
-2.
- - 소프트웨어융합대학
- - 소프트웨어전공
+#### project manager 홍승의(zaeval)
+- coding
+- code review
+- assignment
+- wiki
 
-3. 16복학생 2학년 및 3,4학년
- - 전자정보통신대학
- - 컴퓨터공학부  
+#### assist developer 김린회(zirafe)
+- coding
+- pull request
+
+#### assist developer 정소원(jungsowon)
+- coding
+- pull request
